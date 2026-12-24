@@ -97,6 +97,8 @@ An AI layer and a robotics layer come on top of the national projection, unless 
 
 ## Disclaimer
 
+**This is a personal project.** It is not affiliated with, commissioned by or endorsed by the author's employer, and it does not represent the employer's views.
+
 This data is provided as is, for information and research. It was compiled with care, but it can contain errors, outdated figures or wrong estimates. There is no guarantee that it is complete, correct or fit for your purpose.
 
 - It is not career, financial, legal or HR advice.
