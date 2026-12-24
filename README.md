@@ -95,6 +95,18 @@ An AI layer and a robotics layer come on top of the national projection, unless 
 - Do not compare salaries across countries directly. Currency and net or gross differ.
 - Do not use this as the only reason for a decision about someone's job.
 
+## Disclaimer
+
+This data is provided as is, for information and research. It was compiled with care, but it can contain errors, outdated figures or wrong estimates. There is no guarantee that it is complete, correct or fit for your purpose.
+
+- It is not career, financial, legal or HR advice.
+- Check the official sources before you make a decision or publish a figure.
+- Using the data, the API or the skill is at your own risk. To the extent permitted by law, the author is not liable for any damage that results from it.
+- The API is free and comes without a guarantee of availability. It can change or stop.
+- The statistical offices and institutes named as sources did not review or endorse these scores and outlooks.
+
+Found a mistake? Please [open an issue](https://github.com/simondjanssen/ai-impact-map/issues), so it can be corrected.
+
 ## Update the data
 
 ```bash
@@ -108,8 +120,6 @@ This rebuilds the `data` folder from the public API. It needs only Python 3.
 The scores, outlooks and compilation are licensed under [CC BY 4.0](LICENSE). The official statistics remain subject to the terms of their publishers.
 
 > Janssen, S.D. (2026). *AI Impact Map: Janssen Practical Exposure.* https://simondjanssen.nl/en/ai-map
-
-Found a mistake? Please [open an issue](https://github.com/simondjanssen/ai-impact-map/issues).
 
 ## Author
 
