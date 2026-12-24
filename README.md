@@ -4,6 +4,8 @@
 
 [Explore the map](https://simondjanssen.nl/en/ai-map) · [How the score works](https://simondjanssen.nl/en/jpe) · [Method and sources](https://simondjanssen.nl/en/ai-map/methodology) · [Skill on ClawHub](https://clawhub.ai/simondjanssen/skills/ai-impact-map)
 
+> **Personal project.** Not affiliated with the author's employer. The scores and outlooks are estimates and can contain errors. Read the [disclaimer](#disclaimer).
+
 ## What is JPE?
 
 JPE stands for Janssen Practical Exposure. It is a score from 0 to 10 that estimates how much of the work in an occupation AI can support or take over in practice. It also weighs what holds AI back at work, such as regulation, human contact, physical work and responsibility.
