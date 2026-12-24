@@ -1,0 +1,116 @@
+name,sector,jobs,ai_score,salary_eur,growth_pct,education_level,parttime_pct,jan_sep_2026_vs_2025_pct,cbs_brc,source_type
+Algemeen directeuren,Managers,42000,6,120000,-34,4,12,-3,0511,cbs
+Managers zakelijke diensten,Managers,100000,7,95000,25,4,19,-1,0521,cbs
+Managers productie,Managers,72000,5,82000,53,3,8,-9,0531,cbs
+Managers zorg en welzijn,Managers,37000,4,78000,54,3,43,4,0534,cbs
+Managers onderwijs,Managers,25000,4,76000,39,4,24,-5,0535,cbs
+Managers ICT,Managers,36000,7,105000,71,4,8,-4,0533,cbs
+Managers verkoop/marketing,Managers,64000,7,88000,25,3,12,-1,0522,cbs
+Managers logistiek,Managers,28000,6,80000,27,3,11,1,0532,cbs
+Softwareontwikkelaars,Academisch,210000,9,74000,96,3,21,9,0814,cbs
+Systeem/netwerkspecialisten,Academisch,42000,7,72000,62,3,25,2,0812,aandeel
+Database/dataspecialisten,Academisch,30000,8,70000,62,3,25,2,0812,aandeel
+Wetenschappers exact/tech,Academisch,52000,6,68000,117,4,27,14,0711,aandeel
+Economen en statistici,Academisch,31000,8,72000,58,4,24,16,0412,aandeel
+Juristen,Academisch,73000,7,78000,61,4,31,9,0621,aandeel
+Medisch specialisten,Academisch,24400,5,185000,57,4,35,11,1011,register
+Huisartsen,Academisch,14000,4,118000,57,4,35,11,1011,register
+Psychologen,Academisch,104000,4,60000,76,4,66,10,1022,cbs
+Architecten/stedenbouwers,Academisch,74000,6,62000,90,4,28,2,0714,cbs
+Ingenieurs,Technisch HBO,136000,6,76000,42,3,19,2,0712,aandeel
+Elektrotechnisch ingenieurs,Technisch HBO,35000,6,72000,119,3,17,-16,0713,cbs
+Werktuigbouwkundig ingenieurs,Technisch HBO,44000,6,70000,42,3,19,2,0712,aandeel
+Milieu/geowetenschappers,Technisch HBO,26000,5,60000,117,3,27,14,0711,aandeel
+Universitair docenten,Onderwijs,79000,6,64000,52,4,44,-4,0111,cbs
+Docenten VO,Onderwijs,113000,4,50000,11,3,63,1,0113,cbs
+Basisschoolleerkrachten,Onderwijs,149000,3,42000,-8,3,68,0,0114,cbs
+Docenten MBO/HBO,Onderwijs,39000,5,54000,34,3,56,12,0112,cbs
+Onderwijsondersteuners,Onderwijs,48000,5,36000,55,2,85,-10,0133,cbs
+Verpleegkundigen HBO,Zorg en welzijn,161000,3,46000,48,3,78,-9,1012,cbs
+Verpleegkundigen MBO,Zorg en welzijn,77000,2,38000,35,2,84,-7,1033,cbs
+Verzorgenden,Zorg en welzijn,257000,2,32000,1,1,89,-9,1051,cbs
+Paramedici,Zorg en welzijn,98000,3,42000,38,3,63,1,1013,cbs
+Apothekersassistenten,Zorg en welzijn,26000,5,36000,37,2,85,5,1032,cbs
+Maatschappelijk werkers,Zorg en welzijn,101000,3,44000,58,3,66,7,1021,cbs
+Jeugdzorgwerkers,Zorg en welzijn,42000,3,40000,31,3,74,-1,1041,afgeleid
+Zorgcoördinatoren,Zorg en welzijn,32000,5,58000,48,3,78,-9,1012,afgeleid
+Accountants en auditors,Economisch-admin.,70000,8,65000,53,3,27,7,0411,aandeel
+Financieel analisten,Economisch-admin.,72000,8,72000,58,3,24,16,0412,aandeel
+Controllers,Economisch-admin.,36000,8,74000,53,3,27,7,0411,aandeel
+Belastingadviseurs,Economisch-admin.,26000,8,78000,53,4,27,7,0411,aandeel
+HR-managers en adviseurs,Economisch-admin.,43000,6,60000,93,3,50,-7,0415,aandeel
+Inkopers,Economisch-admin.,42000,8,60000,32,3,25,-1,0321,aandeel
+Logistiek planners,Economisch-admin.,38000,7,52000,37,2,30,0,0435,afgeleid
+Administratief medewerkers,Economisch-admin.,215000,8,34000,-24,2,71,-4,0431,cbs
+Secretaresses,Economisch-admin.,35000,7,38000,-38,2,77,3,0432,cbs
+Klantenservice medewerkers,Economisch-admin.,137000,8,28000,14,1,64,-4,0433,aandeel
+Account/salesmanagers,Commercieel,109000,7,68000,32,3,25,-1,0321,aandeel
+Marketeers,Commercieel,260000,8,58000,79,3,29,0,0311,cbs
+Winkelverkopers,Commercieel,288000,4,24000,-19,1,81,2,0332,cbs
+Verzekeringsadviseurs,Commercieel,35000,7,54000,32,3,25,-1,0321,aandeel
+Recruiters,Commercieel,47000,7,48000,93,3,50,-7,0415,aandeel
+Journalisten,Creatief en media,27000,7,48000,17,3,44,-7,0213,cbs
+Copywriters,Creatief en media,24000,9,46000,14,3,55,-11,0212,aandeel
+Grafisch ontwerpers,Creatief en media,42000,7,44000,66,3,41,1,0221,aandeel
+Vertalers en tolken,Creatief en media,16000,9,44000,14,3,55,-11,0212,aandeel
+Fotografen/videografen,Creatief en media,25000,6,40000,25,2,52,15,0222,cbs
+Kunstenaars/muzikanten,Creatief en media,72000,5,32000,22,3,39,-15,0214+0215,cbs
+Notarissen,Beveiliging/juridisch,14000,7,95000,61,4,31,9,0621,aandeel
+Politieagenten,Beveiliging/juridisch,46800,3,48000,-16,2,19,-13,0632,register
+Brandweerlieden,Beveiliging/juridisch,3100,2,44000,-16,2,19,-13,0632,register
+Beveiligingsmedewerkers,Beveiliging/juridisch,58000,4,28000,-5,1,43,6,0633,cbs
+Militairen,Beveiliging/juridisch,29000,4,46000,21,2,10,27,0634,cbs
+Vrachtwagenchauffeurs,Transport/logistiek,95000,4,41000,-15,1,17,3,1214,cbs
+Buschauffeurs/tram,Transport/logistiek,26000,4,36000,24,1,50,18,1213,cbs
+Taxichauffeurs/bezorgers,Transport/logistiek,101000,5,28000,58,1,66,-7,1212,cbs
+Magazijnmedewerkers,Transport/logistiek,125000,5,33000,14,1,76,-2,1223,afgeleid
+Postbodes/koeriers,Transport/logistiek,38000,4,30000,-30,1,84,-3,1224,afgeleid
+Boeren/akkerbouwers,Landbouw/visserij,24000,3,38000,-20,2,21,-12,0911,cbs
+Veetelers/melkveehouders,Landbouw/visserij,38000,3,36000,-40,2,21,8,0913,cbs
+Tuinders/kwekers,Landbouw/visserij,71000,4,34000,-8,2,35,-6,0912,cbs
+Vissers,Landbouw/visserij,5000,2,42000,-20,1,21,-12,0911,afgeleid
+Bouwvakkers/metselaars,Bouw en installatie,66000,2,40000,2,1,27,8,0731,cbs
+Elektriciens,Bouw en installatie,66000,2,48000,20,2,20,-3,0761,aandeel
+Loodgieters,Bouw en installatie,28000,2,46000,-32,2,18,-6,0734,cbs
+Dakdekkers/isoleerders,Bouw en installatie,28000,2,42000,-5,1,18,-9,0733,afgeleid
+Schilders/afwerkers,Bouw en installatie,33000,2,38000,-27,1,21,-3,0735,cbs
+Timmerlieden,Bouw en installatie,72000,2,40000,-15,2,19,-3,0732,cbs
+Lassers/pijpfitters,Bouw en installatie,28000,2,44000,-20,2,18,-16,0742,cbs
+Bouwopzichters,Bouw en installatie,30000,5,58000,57,3,27,18,0721,afgeleid
+Installateurs energie,Bouw en installatie,30000,3,50000,20,2,20,-3,0761,aandeel
+Monteurs/machinebedieners,Productie/industrie,68000,4,38000,-19,2,32,8,0771,cbs
+CNC-operators,Productie/industrie,22000,5,42000,-29,2,25,8,0741,afgeleid
+Chemische procesoperators,Productie/industrie,21000,5,50000,-9,2,43,16,0723,cbs
+Slagers/bakkers,Productie/industrie,29000,3,32000,-28,2,55,15,0756,cbs
+Onderhoudsmonteurs,Productie/industrie,56000,3,46000,4,2,25,-10,0744,cbs
+Koks/keukenpersoneel,Horeca/facilitair,146000,3,30000,-4,2,69,2,1112+1122,cbs
+Obers/horecamedewerkers,Horeca/facilitair,234000,3,22000,-2,1,86,-3,1113,cbs
+Hotel/receptionisten,Horeca/facilitair,41000,5,28000,14,2,64,-4,0433,aandeel
+Schoonmakers,Horeca/facilitair,223000,2,22000,-13,1,84,-4,1121,cbs
+Facilitaire medewerkers,Horeca/facilitair,59000,3,28000,48,1,46,-10,1115,cbs
+Beleidsambtenaren,Overheid/publiek,123000,7,62000,112,3,38,6,0414,cbs
+Gemeenteambtenaren,Overheid/publiek,71000,6,46000,59,2,45,-1,0612,aandeel
+Belastingambtenaren,Overheid/publiek,23000,7,52000,59,3,45,-1,0612,aandeel
+UWV/SVB medewerkers,Overheid/publiek,19900,7,46000,59,2,45,-1,0612,register
+Rechters/officieren,Overheid/publiek,3500,4,115000,61,4,31,9,0621,register
+Cybersecurityspecialisten,ICT operationeel,68000,6,88000,89,3,19,5,0813,aandeel
+IT-projectmanagers,ICT operationeel,108000,7,82000,89,3,19,5,0813,aandeel
+IT-beheerders/helpdesk,ICT operationeel,50000,6,50000,39,2,32,-5,0821,cbs
+Data-engineers,ICT operationeel,26000,7,72000,62,3,25,2,0812,aandeel
+UX-designers,ICT operationeel,36000,6,62000,66,3,41,1,0221,aandeel
+Corporate recruiters,Recruitment,25000,7,56000,93,3,50,-7,0415,aandeel
+Intercedenten uitzendbureau,Recruitment,19000,7,40000,-13,2,37,6,0422,aandeel
+L&D specialisten,Recruitment,14000,7,60000,93,3,50,-7,0415,aandeel
+HR-business partners,Recruitment,17000,5,68000,93,3,50,-7,0415,aandeel
+Bedrijfskundigen en organisatieadviseurs,Economisch-admin.,204000,7,70000,70,3,28,8,0413,cbs
+Boekhouders en administrateurs,Economisch-admin.,157000,8,50000,73,3,41,-7,0421,cbs
+Financieel administratief medewerkers,Economisch-admin.,133000,8,39000,6,2,66,0,0434,cbs
+Office managers en managementassistenten,Economisch-admin.,146000,7,41000,26,2,61,-2,0423,cbs
+Zakelijke dienstverleners,Economisch-admin.,71000,6,51000,-13,3,37,6,0422,aandeel
+Onderwijsbegeleiders en overige docenten,Onderwijs,111000,5,51000,82,3,59,-2,0115,cbs
+Winkeliers en teamleiders detailhandel,Commercieel,106000,5,34000,-14,2,46,14,0331,cbs
+Productieleiders industrie en bouw,Productie/industrie,92000,5,59000,61,2,15,-8,0722,cbs
+Overige verkopers,Commercieel,117000,4,27000,-6,2,64,-7,0334,cbs
+Kassamedewerkers,Commercieel,88000,4,17000,-9,1,95,6,0333,cbs
+Dokters- en tandartsassistenten,Zorg en welzijn,88000,4,32000,19,2,81,-4,1034,cbs
+Pedagogisch medewerkers kinderopvang,Onderwijs,129000,2,30000,19,2,82,-3,0132,cbs
