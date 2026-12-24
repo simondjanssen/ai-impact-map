@@ -123,8 +123,13 @@ This is a shortened answer.
 
 These are estimates. Do not use them as the only reason for a decision about someone's job.
 
+## Disclaimer
+
+This is a personal project, not affiliated with the author's employer. The data is provided as is and can contain errors. It is not career, financial, legal or HR advice, and use is at your own risk. Found a mistake? [Report it on GitHub](https://github.com/simondjanssen/ai-impact-map/issues).
+
 ## More
 
+- [Open data on GitHub](https://github.com/simondjanssen/ai-impact-map)
 - [AI Impact Map](https://simondjanssen.nl/en/ai-map)
 - [How the JPE score works](https://simondjanssen.nl/en/jpe)
 - [Method and sources](https://simondjanssen.nl/en/ai-map/methodology)
