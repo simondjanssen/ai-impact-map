@@ -1,5 +1,7 @@
 # AI Impact Map
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626408.svg)](https://doi.org/10.5281/zenodo.25626408)
+
 **What does AI do to your job?** Scores and a jobs outlook to 2030 for 548 occupations in the Netherlands, United States, United Kingdom, Germany and France. Open data, free API, no key.
 
 [Explore the map](https://simondjanssen.nl/en/ai-map) · [How the score works](https://simondjanssen.nl/en/jpe) · [Method and sources](https://simondjanssen.nl/en/ai-map/methodology) · [Skill on ClawHub](https://clawhub.ai/simondjanssen/skills/ai-impact-map)
