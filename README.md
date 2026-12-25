@@ -4,7 +4,7 @@
 
 **What does AI do to your job?** Scores and a jobs outlook to 2030 for 548 occupations in the Netherlands, United States, United Kingdom, Germany and France. Open data, free API, no key.
 
-[Explore the map](https://simondjanssen.nl/en/ai-map) · [How the score works](https://simondjanssen.nl/en/jpe) · [Method and sources](https://simondjanssen.nl/en/ai-map/methodology) · [Skill on ClawHub](https://clawhub.ai/simondjanssen/skills/ai-impact-map)
+[Explore the map](https://simondjanssen.nl/en/ai-map) · [How the score works](https://simondjanssen.nl/en/jpe) · [Method and sources](https://simondjanssen.nl/en/ai-map/methodology) · [Hugging Face](https://huggingface.co/datasets/simondjanssen/ai-impact-map) · [Skill on ClawHub](https://clawhub.ai/simondjanssen/skills/ai-impact-map)
 
 > **Personal project.** Not affiliated with the author's employer. The scores and outlooks are estimates and can contain errors. Read the [disclaimer](#disclaimer).
 
