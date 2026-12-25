@@ -1,116 +1,116 @@
-name,sector,jobs,ai_score,salary_eur,growth_pct,education_level,parttime_pct,jan_sep_2026_vs_2025_pct,cbs_brc,source_type
-Algemeen directeuren,Managers,42000,6,120000,-34,4,12,-3,0511,cbs
-Managers zakelijke diensten,Managers,100000,7,95000,25,4,19,-1,0521,cbs
-Managers productie,Managers,72000,5,82000,53,3,8,-9,0531,cbs
-Managers zorg en welzijn,Managers,37000,4,78000,54,3,43,4,0534,cbs
-Managers onderwijs,Managers,25000,4,76000,39,4,24,-5,0535,cbs
-Managers ICT,Managers,36000,7,105000,71,4,8,-4,0533,cbs
-Managers verkoop/marketing,Managers,64000,7,88000,25,3,12,-1,0522,cbs
-Managers logistiek,Managers,28000,6,80000,27,3,11,1,0532,cbs
-Softwareontwikkelaars,Academisch,210000,9,74000,96,3,21,9,0814,cbs
-Systeem/netwerkspecialisten,Academisch,42000,7,72000,62,3,25,2,0812,aandeel
-Database/dataspecialisten,Academisch,30000,8,70000,62,3,25,2,0812,aandeel
-Wetenschappers exact/tech,Academisch,52000,6,68000,117,4,27,14,0711,aandeel
-Economen en statistici,Academisch,31000,8,72000,58,4,24,16,0412,aandeel
-Juristen,Academisch,73000,7,78000,61,4,31,9,0621,aandeel
-Medisch specialisten,Academisch,24400,5,185000,57,4,35,11,1011,register
-Huisartsen,Academisch,14000,4,118000,57,4,35,11,1011,register
-Psychologen,Academisch,104000,4,60000,76,4,66,10,1022,cbs
-Architecten/stedenbouwers,Academisch,74000,6,62000,90,4,28,2,0714,cbs
-Ingenieurs,Technisch HBO,136000,6,76000,42,3,19,2,0712,aandeel
-Elektrotechnisch ingenieurs,Technisch HBO,35000,6,72000,119,3,17,-16,0713,cbs
-Werktuigbouwkundig ingenieurs,Technisch HBO,44000,6,70000,42,3,19,2,0712,aandeel
-Milieu/geowetenschappers,Technisch HBO,26000,5,60000,117,3,27,14,0711,aandeel
-Universitair docenten,Onderwijs,79000,6,64000,52,4,44,-4,0111,cbs
-Docenten VO,Onderwijs,113000,4,50000,11,3,63,1,0113,cbs
-Basisschoolleerkrachten,Onderwijs,149000,3,42000,-8,3,68,0,0114,cbs
-Docenten MBO/HBO,Onderwijs,39000,5,54000,34,3,56,12,0112,cbs
-Onderwijsondersteuners,Onderwijs,48000,5,36000,55,2,85,-10,0133,cbs
-Verpleegkundigen HBO,Zorg en welzijn,161000,3,46000,48,3,78,-9,1012,cbs
-Verpleegkundigen MBO,Zorg en welzijn,77000,2,38000,35,2,84,-7,1033,cbs
-Verzorgenden,Zorg en welzijn,257000,2,32000,1,1,89,-9,1051,cbs
-Paramedici,Zorg en welzijn,98000,3,42000,38,3,63,1,1013,cbs
-Apothekersassistenten,Zorg en welzijn,26000,5,36000,37,2,85,5,1032,cbs
-Maatschappelijk werkers,Zorg en welzijn,101000,3,44000,58,3,66,7,1021,cbs
-Jeugdzorgwerkers,Zorg en welzijn,42000,3,40000,31,3,74,-1,1041,afgeleid
-Zorgcoördinatoren,Zorg en welzijn,32000,5,58000,48,3,78,-9,1012,afgeleid
-Accountants en auditors,Economisch-admin.,70000,8,65000,53,3,27,7,0411,aandeel
-Financieel analisten,Economisch-admin.,72000,8,72000,58,3,24,16,0412,aandeel
-Controllers,Economisch-admin.,36000,8,74000,53,3,27,7,0411,aandeel
-Belastingadviseurs,Economisch-admin.,26000,8,78000,53,4,27,7,0411,aandeel
-HR-managers en adviseurs,Economisch-admin.,43000,6,60000,93,3,50,-7,0415,aandeel
-Inkopers,Economisch-admin.,42000,8,60000,32,3,25,-1,0321,aandeel
-Logistiek planners,Economisch-admin.,38000,7,52000,37,2,30,0,0435,afgeleid
-Administratief medewerkers,Economisch-admin.,215000,8,34000,-24,2,71,-4,0431,cbs
-Secretaresses,Economisch-admin.,35000,7,38000,-38,2,77,3,0432,cbs
-Klantenservice medewerkers,Economisch-admin.,137000,8,28000,14,1,64,-4,0433,aandeel
-Account/salesmanagers,Commercieel,109000,7,68000,32,3,25,-1,0321,aandeel
-Marketeers,Commercieel,260000,8,58000,79,3,29,0,0311,cbs
-Winkelverkopers,Commercieel,288000,4,24000,-19,1,81,2,0332,cbs
-Verzekeringsadviseurs,Commercieel,35000,7,54000,32,3,25,-1,0321,aandeel
-Recruiters,Commercieel,47000,7,48000,93,3,50,-7,0415,aandeel
-Journalisten,Creatief en media,27000,7,48000,17,3,44,-7,0213,cbs
-Copywriters,Creatief en media,24000,9,46000,14,3,55,-11,0212,aandeel
-Grafisch ontwerpers,Creatief en media,42000,7,44000,66,3,41,1,0221,aandeel
-Vertalers en tolken,Creatief en media,16000,9,44000,14,3,55,-11,0212,aandeel
-Fotografen/videografen,Creatief en media,25000,6,40000,25,2,52,15,0222,cbs
-Kunstenaars/muzikanten,Creatief en media,72000,5,32000,22,3,39,-15,0214+0215,cbs
-Notarissen,Beveiliging/juridisch,14000,7,95000,61,4,31,9,0621,aandeel
-Politieagenten,Beveiliging/juridisch,46800,3,48000,-16,2,19,-13,0632,register
-Brandweerlieden,Beveiliging/juridisch,3100,2,44000,-16,2,19,-13,0632,register
-Beveiligingsmedewerkers,Beveiliging/juridisch,58000,4,28000,-5,1,43,6,0633,cbs
-Militairen,Beveiliging/juridisch,29000,4,46000,21,2,10,27,0634,cbs
-Vrachtwagenchauffeurs,Transport/logistiek,95000,4,41000,-15,1,17,3,1214,cbs
-Buschauffeurs/tram,Transport/logistiek,26000,4,36000,24,1,50,18,1213,cbs
-Taxichauffeurs/bezorgers,Transport/logistiek,101000,5,28000,58,1,66,-7,1212,cbs
-Magazijnmedewerkers,Transport/logistiek,125000,5,33000,14,1,76,-2,1223,afgeleid
-Postbodes/koeriers,Transport/logistiek,38000,4,30000,-30,1,84,-3,1224,afgeleid
-Boeren/akkerbouwers,Landbouw/visserij,24000,3,38000,-20,2,21,-12,0911,cbs
-Veetelers/melkveehouders,Landbouw/visserij,38000,3,36000,-40,2,21,8,0913,cbs
-Tuinders/kwekers,Landbouw/visserij,71000,4,34000,-8,2,35,-6,0912,cbs
-Vissers,Landbouw/visserij,5000,2,42000,-20,1,21,-12,0911,afgeleid
-Bouwvakkers/metselaars,Bouw en installatie,66000,2,40000,2,1,27,8,0731,cbs
-Elektriciens,Bouw en installatie,66000,2,48000,20,2,20,-3,0761,aandeel
-Loodgieters,Bouw en installatie,28000,2,46000,-32,2,18,-6,0734,cbs
-Dakdekkers/isoleerders,Bouw en installatie,28000,2,42000,-5,1,18,-9,0733,afgeleid
-Schilders/afwerkers,Bouw en installatie,33000,2,38000,-27,1,21,-3,0735,cbs
-Timmerlieden,Bouw en installatie,72000,2,40000,-15,2,19,-3,0732,cbs
-Lassers/pijpfitters,Bouw en installatie,28000,2,44000,-20,2,18,-16,0742,cbs
-Bouwopzichters,Bouw en installatie,30000,5,58000,57,3,27,18,0721,afgeleid
-Installateurs energie,Bouw en installatie,30000,3,50000,20,2,20,-3,0761,aandeel
-Monteurs/machinebedieners,Productie/industrie,68000,4,38000,-19,2,32,8,0771,cbs
-CNC-operators,Productie/industrie,22000,5,42000,-29,2,25,8,0741,afgeleid
-Chemische procesoperators,Productie/industrie,21000,5,50000,-9,2,43,16,0723,cbs
-Slagers/bakkers,Productie/industrie,29000,3,32000,-28,2,55,15,0756,cbs
-Onderhoudsmonteurs,Productie/industrie,56000,3,46000,4,2,25,-10,0744,cbs
-Koks/keukenpersoneel,Horeca/facilitair,146000,3,30000,-4,2,69,2,1112+1122,cbs
-Obers/horecamedewerkers,Horeca/facilitair,234000,3,22000,-2,1,86,-3,1113,cbs
-Hotel/receptionisten,Horeca/facilitair,41000,5,28000,14,2,64,-4,0433,aandeel
-Schoonmakers,Horeca/facilitair,223000,2,22000,-13,1,84,-4,1121,cbs
-Facilitaire medewerkers,Horeca/facilitair,59000,3,28000,48,1,46,-10,1115,cbs
-Beleidsambtenaren,Overheid/publiek,123000,7,62000,112,3,38,6,0414,cbs
-Gemeenteambtenaren,Overheid/publiek,71000,6,46000,59,2,45,-1,0612,aandeel
-Belastingambtenaren,Overheid/publiek,23000,7,52000,59,3,45,-1,0612,aandeel
-UWV/SVB medewerkers,Overheid/publiek,19900,7,46000,59,2,45,-1,0612,register
-Rechters/officieren,Overheid/publiek,3500,4,115000,61,4,31,9,0621,register
-Cybersecurityspecialisten,ICT operationeel,68000,6,88000,89,3,19,5,0813,aandeel
-IT-projectmanagers,ICT operationeel,108000,7,82000,89,3,19,5,0813,aandeel
-IT-beheerders/helpdesk,ICT operationeel,50000,6,50000,39,2,32,-5,0821,cbs
-Data-engineers,ICT operationeel,26000,7,72000,62,3,25,2,0812,aandeel
-UX-designers,ICT operationeel,36000,6,62000,66,3,41,1,0221,aandeel
-Corporate recruiters,Recruitment,25000,7,56000,93,3,50,-7,0415,aandeel
-Intercedenten uitzendbureau,Recruitment,19000,7,40000,-13,2,37,6,0422,aandeel
-L&D specialisten,Recruitment,14000,7,60000,93,3,50,-7,0415,aandeel
-HR-business partners,Recruitment,17000,5,68000,93,3,50,-7,0415,aandeel
-Bedrijfskundigen en organisatieadviseurs,Economisch-admin.,204000,7,70000,70,3,28,8,0413,cbs
-Boekhouders en administrateurs,Economisch-admin.,157000,8,50000,73,3,41,-7,0421,cbs
-Financieel administratief medewerkers,Economisch-admin.,133000,8,39000,6,2,66,0,0434,cbs
-Office managers en managementassistenten,Economisch-admin.,146000,7,41000,26,2,61,-2,0423,cbs
-Zakelijke dienstverleners,Economisch-admin.,71000,6,51000,-13,3,37,6,0422,aandeel
-Onderwijsbegeleiders en overige docenten,Onderwijs,111000,5,51000,82,3,59,-2,0115,cbs
-Winkeliers en teamleiders detailhandel,Commercieel,106000,5,34000,-14,2,46,14,0331,cbs
-Productieleiders industrie en bouw,Productie/industrie,92000,5,59000,61,2,15,-8,0722,cbs
-Overige verkopers,Commercieel,117000,4,27000,-6,2,64,-7,0334,cbs
-Kassamedewerkers,Commercieel,88000,4,17000,-9,1,95,6,0333,cbs
-Dokters- en tandartsassistenten,Zorg en welzijn,88000,4,32000,19,2,81,-4,1034,cbs
-Pedagogisch medewerkers kinderopvang,Onderwijs,129000,2,30000,19,2,82,-3,0132,cbs
+name,sector,jobs,ai_score,salary_eur,growth_pct,education_level,parttime_pct,jan_sep_2026_vs_2025_pct,cbs_brc,source_type,vulnerability,forecast_2030_pct,range_low,range_high,salary_is_estimate,survey_break_2020_2021_pct,register_source,jobs_basis,jobs_estimated,cbs_group_name,growth_and_parttime_cover
+Algemeen directeuren,Managers,42000,6,120000,-34,4,12,-3,0511,cbs,4,5,-5,10,yes,-71,,cbs,no,Algemeen directeuren,whole CBS group
+Managers zakelijke diensten,Managers,100000,7,95000,25,4,19,-1,0521,cbs,5,-3,-10,5,yes,42,,cbs,no,Managers zakelijke en administratieve dienstverlening,whole CBS group
+Managers productie,Managers,72000,5,82000,53,3,8,-9,0531,cbs,4,-1,-5,5,yes,,,cbs,no,Managers productie,whole CBS group
+Managers zorg en welzijn,Managers,37000,4,78000,54,3,43,4,0534,cbs,3,3,-5,10,yes,,,cbs,no,Managers zorginstellingen,whole CBS group
+Managers onderwijs,Managers,25000,4,76000,39,4,24,-5,0535,cbs,3,2,-5,10,yes,,,cbs,no,Managers onderwijs,whole CBS group
+Managers ICT,Managers,36000,7,105000,71,4,8,-4,0533,cbs,6,1,-10,10,yes,30,,cbs,no,Managers ICT,whole CBS group
+Managers verkoop/marketing,Managers,64000,7,88000,25,3,13,-1,0522,cbs,5,-2,-10,5,yes,37,,cbs,no,Managers verkoop en marketing,whole CBS group
+Managers logistiek,Managers,28000,6,80000,27,3,11,1,0532,cbs,5,6,-5,15,yes,50,,cbs,no,Managers logistiek,whole CBS group
+Softwareontwikkelaars,ICT,210000,9,74000,96,3,21,9,0814,cbs,7,-3,-15,5,yes,22,,cbs,no,Software- en applicatieontwikkelaars,whole CBS group
+Systeem/netwerkspecialisten,ICT,35000,7,72000,62,3,25,2,0812,aandeel,5,-1,-10,5,yes,28,,share,yes,Systeembeheerders en netwerkspecialisten,whole CBS group
+Database/dataspecialisten,ICT,25000,8,70000,62,3,25,2,0812,aandeel,6,-2,-15,5,yes,28,,share,yes,Systeembeheerders en netwerkspecialisten,whole CBS group
+Wetenschappers exact/tech,Techniek en wetenschap,52000,6,68000,117,4,27,14,0711,aandeel,4,-2,-10,5,yes,32,,share,yes,"Biologen, wiskundigen en natuurwetenschappers",whole CBS group
+Economen en statistici,Administratie en financiën,31000,8,72000,58,4,24,16,0412,aandeel,6,-1,-10,5,yes,,,share,yes,Financieel specialisten en economen,whole CBS group
+Juristen,Beveiliging/juridisch,80000,7,78000,61,4,31,9,0621,cbs,5,2,-5,10,yes,,,cbs_minus,yes,Juristen,whole CBS group
+Medisch specialisten,Zorg en welzijn,24400,5,185000,57,4,35,11,1011,register,3,6,0,10,yes,,"CBS 84061NED, werkzaam in de zorg in 2024: 20.900 medisch specialisten + 3.500 psychiaters",register,no,Artsen,whole CBS group
+Huisartsen,Zorg en welzijn,14000,4,118000,57,4,35,11,1011,register,3,7,0,15,yes,,"CBS 84061NED, werkzaam in de zorg in 2024",register,no,Artsen,whole CBS group
+Psychologen,Zorg en welzijn,104000,4,60000,76,4,66,10,1022,cbs,3,4,0,10,yes,,,cbs,no,Psychologen en sociologen,whole CBS group
+Architecten/stedenbouwers,Techniek en wetenschap,74000,6,62000,90,4,28,2,0714,cbs,4,1,-5,10,yes,30,,cbs,no,Architecten en planologen,whole CBS group
+Ingenieurs,Techniek en wetenschap,136000,6,76000,42,3,19,2,0712,aandeel,5,2,-5,10,yes,,,share,yes,Ingenieurs (geen elektrotechniek),whole CBS group
+Elektrotechnisch ingenieurs,Techniek en wetenschap,35000,6,72000,119,3,17,-16,0713,cbs,5,-14,-20,-5,yes,,,cbs,no,Elektrotechnisch ingenieurs,whole CBS group
+Werktuigbouwkundig ingenieurs,Techniek en wetenschap,44000,6,70000,42,3,19,2,0712,aandeel,4,2,-5,10,yes,,,share,yes,Ingenieurs (geen elektrotechniek),whole CBS group
+Milieu/geowetenschappers,Techniek en wetenschap,26000,5,60000,117,3,27,14,0711,aandeel,4,-1,-10,5,yes,32,,share,yes,"Biologen, wiskundigen en natuurwetenschappers",whole CBS group
+Docenten hbo en universiteit,Onderwijs,79000,6,64000,52,4,44,-4,0111,cbs,4,-1,-10,5,yes,,,cbs,no,Docenten hoger onderwijs en hoogleraren,whole CBS group
+Docenten VO,Onderwijs,113000,4,50000,11,3,63,1,0113,cbs,3,2,-5,5,yes,,,cbs,no,Docenten algemene vakken secundair onderwijs,whole CBS group
+Basisschoolleerkrachten,Onderwijs,149000,3,42000,-8,3,68,0,0114,cbs,2,-3,-10,5,yes,,,cbs,no,Leerkrachten basisonderwijs,whole CBS group
+Docenten mbo,Onderwijs,39000,5,54000,34,3,56,12,0112,cbs,4,2,-5,10,yes,,,cbs,no,Docenten beroepsgerichte vakken secundair onderwijs,whole CBS group
+Onderwijsondersteuners,Onderwijs,48000,5,36000,55,2,85,-10,0133,cbs,4,6,0,15,yes,32,,cbs,no,Onderwijsassistenten,whole CBS group
+Verpleegkundigen HBO,Zorg en welzijn,129000,3,46000,48,3,78,-9,1012,cbs,2,7,0,10,yes,,,cbs_minus,yes,Gespecialiseerd verpleegkundigen,whole CBS group
+Verpleegkundigen MBO,Zorg en welzijn,77000,2,38000,35,2,84,-7,1033,cbs,1,9,5,15,yes,,,cbs,no,Verpleegkundigen (mbo),whole CBS group
+Verzorgenden,Zorg en welzijn,257000,2,32000,1,1,89,-9,1051,cbs,1,6,0,10,yes,,,cbs,no,Verzorgenden,whole CBS group
+Paramedici,Zorg en welzijn,98000,3,42000,38,3,63,1,1013,cbs,2,7,0,10,yes,15,,cbs,no,Fysiotherapeuten,whole CBS group
+Apothekersassistenten,Zorg en welzijn,26000,5,36000,37,2,85,5,1032,cbs,4,4,-5,10,yes,39,,cbs,no,Apothekersassistenten,whole CBS group
+Maatschappelijk werkers,Zorg en welzijn,101000,3,44000,58,3,66,7,1021,cbs,2,4,0,10,yes,,,cbs,no,Maatschappelijk werkers,whole CBS group
+Jeugdzorgwerkers,Zorg en welzijn,42000,3,40000,31,3,74,-1,1041,afgeleid,2,5,0,10,yes,,,own_estimate,yes,"Sociaal werkers, groeps- en woonbegeleiders",whole CBS group
+Zorgcoördinatoren,Zorg en welzijn,32000,5,58000,48,3,78,-9,1012,afgeleid,4,5,0,10,yes,,,own_estimate,yes,Gespecialiseerd verpleegkundigen,whole CBS group
+Accountants en auditors,Administratie en financiën,70000,8,65000,53,3,27,7,0411,aandeel,7,-1,-10,10,yes,16,,share,yes,Accountants,whole CBS group
+Financieel analisten,Administratie en financiën,72000,8,72000,58,3,24,16,0412,aandeel,6,-1,-10,5,yes,,,share,yes,Financieel specialisten en economen,whole CBS group
+Controllers,Administratie en financiën,36000,8,74000,53,3,27,7,0411,aandeel,6,-1,-10,10,yes,16,,share,yes,Accountants,whole CBS group
+Belastingadviseurs,Administratie en financiën,26000,8,78000,53,4,27,7,0411,aandeel,6,-1,-10,10,yes,16,,share,yes,Accountants,whole CBS group
+HR-managers en adviseurs,Administratie en financiën,43000,6,60000,93,3,50,-7,0415,aandeel,5,1,-5,10,yes,,,share,yes,Specialisten personeels- en loopbaanontwikkeling,whole CBS group
+Inkopers,Administratie en financiën,42000,8,60000,32,3,25,-1,0321,aandeel,6,-6,-15,0,yes,18,,share,yes,Accountmanagers retail en inkopers,whole CBS group
+Logistiek planners,Administratie en financiën,38000,7,52000,37,2,30,0,0435,afgeleid,6,-1,-10,5,yes,,,own_estimate,yes,Werkvoorbereiders en logistiek medewerkers,whole CBS group
+Administratief medewerkers,Administratie en financiën,201000,8,34000,-24,2,71,-4,0431,cbs,8,-8,-20,0,yes,,,cbs_minus,yes,Administratief medewerkers,whole CBS group
+Secretaresses,Administratie en financiën,35000,7,38000,-37,2,77,3,0432,cbs,6,-13,-20,-5,yes,,,cbs,no,Secretarieel medewerkers,whole CBS group
+Klantenservice medewerkers,Administratie en financiën,137000,8,28000,14,1,64,-4,0433,aandeel,8,-2,-15,5,yes,,,share,yes,Klantenservice medewerkers en receptionisten,whole CBS group
+Account/salesmanagers,Commercieel,109000,7,68000,32,3,25,-1,0321,aandeel,5,-5,-15,0,yes,18,,share,yes,Accountmanagers retail en inkopers,whole CBS group
+Marketeers,Commercieel,260000,8,58000,79,3,29,0,0311,cbs,6,-2,-15,5,yes,28,,cbs,no,"Adviseurs marketing, public relations en sales",whole CBS group
+Winkelverkopers,Commercieel,288000,4,24000,-19,1,81,2,0332,cbs,4,-8,-15,0,yes,,,cbs,no,Verkoopmedewerkers detailhandel,whole CBS group
+Verzekeringsadviseurs,Commercieel,35000,7,54000,32,3,25,-1,0321,aandeel,6,-5,-15,0,yes,18,,share,yes,Accountmanagers retail en inkopers,whole CBS group
+Recruiters,Recruitment,47000,7,48000,93,3,50,-7,0415,aandeel,6,0,-10,5,yes,,,share,yes,Specialisten personeels- en loopbaanontwikkeling,whole CBS group
+Journalisten,Creatief en media,27000,7,48000,17,3,44,-7,0213,cbs,6,5,-5,15,yes,,,cbs,no,Journalisten,whole CBS group
+Copywriters,Creatief en media,24000,9,46000,14,3,55,-11,0212,aandeel,8,0,-10,10,yes,17,,share,yes,Auteurs en taalkundigen,whole CBS group
+Grafisch ontwerpers,Creatief en media,42000,7,44000,66,3,41,1,0221,aandeel,6,-2,-10,5,yes,21,,share,yes,Grafisch vormgevers en productontwerpers,whole CBS group
+Vertalers en tolken,Creatief en media,16000,9,44000,14,3,55,-11,0212,aandeel,7,0,-10,10,yes,17,,share,yes,Auteurs en taalkundigen,whole CBS group
+Fotografen/videografen,Creatief en media,25000,6,40000,25,2,52,15,0222,cbs,5,-4,-10,0,yes,,,cbs,no,Fotografen en interieurontwerpers,whole CBS group
+Kunstenaars/muzikanten,Creatief en media,72000,5,32000,22,3,39,-15,0214+0215,cbs,4,-2,-10,5,yes,,,cbs_sum,no,Beeldend kunstenaars + Uitvoerend kunstenaars,whole CBS group
+Notarissen,Beveiliging/juridisch,3600,7,95000,61,4,31,9,0621,register,5,2,-5,10,yes,,"KNB, 1 januari 2026: 3.570 leden (1.181 notarissen, 263 toegevoegd notarissen en 2.126 kandidaat-notarissen)",register,no,Juristen,whole CBS group
+Politieagenten,Beveiliging/juridisch,48500,3,48000,-16,2,19,-13,0632,register,2,3,-5,10,yes,18,"Jaarverantwoording politie 2025: operationele sterkte 48.480 fte op 31-12-2025, zonder aspiranten. Voltijdbanen, geen personen",register,no,Politie en brandweer,whole CBS group
+Brandweerlieden,Beveiliging/juridisch,3100,2,44000,-16,2,19,-13,0632,register,1,3,-5,10,yes,18,"NIPV, brandweercijfers 2023: 14% beroeps van 22.383 repressief personeel",register,no,Politie en brandweer,whole CBS group
+Beveiligingsmedewerkers,Beveiliging/juridisch,58000,4,28000,-5,1,43,6,0633,cbs,3,-1,-10,5,yes,,,cbs,no,Beveiligingspersoneel,whole CBS group
+Militairen,Beveiliging/juridisch,29000,4,46000,21,2,10,27,0634,cbs,3,1,-5,5,yes,,,cbs,no,Militaire beroepen,whole CBS group
+Vrachtwagenchauffeurs,Transport/logistiek,95000,4,41000,-15,1,17,3,1214,cbs,3,3,0,10,yes,,,cbs,no,Vrachtwagenchauffeurs,whole CBS group
+Buschauffeurs/tram,Transport/logistiek,26000,4,36000,24,1,50,18,1213,cbs,3,0,-5,5,yes,-21,,cbs,no,Buschauffeurs en trambestuurders,whole CBS group
+Taxichauffeurs/bezorgers,Transport/logistiek,101000,5,28000,58,1,66,-7,1212,cbs,4,-5,-15,5,yes,,,cbs,no,"Chauffeurs auto's, taxi's en bestelwagens",whole CBS group
+Magazijnmedewerkers,Transport/logistiek,125000,5,33000,14,1,76,-2,1223,afgeleid,4,-7,-15,0,yes,,,own_estimate,yes,"Laders, lossers en vakkenvullers",whole CBS group
+Postbodes,Transport/logistiek,14000,4,30000,-24,1,71,-4,0431,register,3,-4,-10,0,yes,,"PostNL, cao postbezorgers 2026: 14.000 postbezorgers. Kleinere postbedrijven en sorteerders tellen niet mee",register,no,Administratief medewerkers,whole CBS group
+Boeren/akkerbouwers,Landbouw/visserij,24000,3,38000,-20,2,21,-12,0911,cbs,3,-3,-10,5,yes,,,cbs,no,Land- en bosbouwers,whole CBS group
+Veetelers/melkveehouders,Landbouw/visserij,37000,3,36000,-40,2,21,8,0913,cbs,3,0,-5,5,yes,,,cbs_minus,yes,Veetelers,whole CBS group
+Tuinders/kwekers,Landbouw/visserij,71000,4,34000,-8,2,35,-6,0912,cbs,3,-2,-10,5,yes,-28,,cbs,no,"Hoveniers, tuinders en kwekers",whole CBS group
+Vissers,Landbouw/visserij,1500,2,42000,-40,1,21,8,0913,register,2,2,-5,5,yes,,"Wageningen University & Research, Visserij in cijfers: 1.543 opvarenden in 2025, zonder mossel- en oesterkweek",register,no,Veetelers,whole CBS group
+Bouwvakkers/metselaars,Bouw en installatie,66000,2,40000,2,1,27,8,0731,cbs,2,2,-5,5,yes,,,cbs,no,Bouwarbeiders ruwbouw,whole CBS group
+Elektriciens,Bouw en installatie,66000,2,48000,20,2,20,-3,0761,aandeel,2,3,0,10,yes,,,share,yes,Elektriciens en elektromonteurs,whole CBS group
+Loodgieters en pijpfitters,Bouw en installatie,28000,2,46000,-32,2,18,-6,0734,cbs,2,1,-5,5,yes,-17,,cbs,no,Loodgieters en pijpfitters,whole CBS group
+Dakdekkers/isoleerders,Bouw en installatie,28000,2,42000,-5,1,18,-9,0733,afgeleid,2,1,-5,5,yes,-19,,own_estimate,yes,Bouwarbeiders afbouw,whole CBS group
+Schilders/afwerkers,Bouw en installatie,33000,2,38000,-27,1,21,-3,0735,cbs,2,4,0,10,yes,,,cbs,no,"Schilders, verf- en lakspuiters",whole CBS group
+Timmerlieden,Bouw en installatie,72000,2,40000,-15,2,19,-3,0732,cbs,2,3,-5,10,yes,,,cbs,no,Timmerlieden,whole CBS group
+Lassers en plaatwerkers,Bouw en installatie,28000,2,44000,-20,2,18,-16,0742,cbs,2,-1,-10,5,yes,-34,,cbs,no,Lassers en plaatwerkers,whole CBS group
+Bouwopzichters,Bouw en installatie,30000,5,58000,57,3,27,18,0721,afgeleid,4,-1,-5,5,yes,,,own_estimate,yes,Technici bouwkunde en natuur,whole CBS group
+Installateurs energie,Bouw en installatie,30000,3,50000,20,2,20,-3,0761,aandeel,2,3,0,10,yes,,,share,yes,Elektriciens en elektromonteurs,whole CBS group
+Monteurs/machinebedieners,Productie/industrie,68000,4,38000,-19,2,32,8,0771,cbs,3,-6,-15,0,yes,,,cbs,no,Machine operators,whole CBS group
+CNC-operators,Productie/industrie,22000,5,42000,-29,2,25,8,0741,afgeleid,4,-10,-20,0,yes,,,own_estimate,yes,Metaalbewerkers en constructiewerkers,whole CBS group
+Chemische procesoperators,Productie/industrie,21000,5,50000,-9,2,43,16,0723,cbs,4,-3,-10,5,yes,-20,,cbs,no,Procesoperators,whole CBS group
+Slagers/bakkers,Productie/industrie,29000,3,32000,-27,2,55,15,0756,cbs,2,-4,-10,0,yes,-17,,cbs,no,Slagers en bakkers,whole CBS group
+Onderhoudsmonteurs,Productie/industrie,56000,3,46000,4,2,25,-10,0744,cbs,2,-1,-5,5,yes,,,cbs,no,Machinemonteurs,whole CBS group
+Koks/keukenpersoneel,Horeca/facilitair,146000,3,30000,-4,2,69,2,1112+1122,cbs,2,0,-5,5,yes,-16,,cbs_sum,no,Koks + Keukenhulpen,whole CBS group
+Obers/horecamedewerkers,Horeca/facilitair,234000,3,22000,-2,1,86,-3,1113,cbs,2,-3,-10,5,yes,-31,,cbs,no,Medewerkers bediening horeca en barpersoneel,whole CBS group
+Hotel/receptionisten,Horeca/facilitair,41000,5,28000,14,2,64,-4,0433,aandeel,4,0,-5,5,yes,,,share,yes,Klantenservice medewerkers en receptionisten,whole CBS group
+Schoonmakers,Horeca/facilitair,223000,2,22000,-13,1,84,-4,1121,cbs,2,-2,-10,5,yes,,,cbs,no,Schoonmakers,whole CBS group
+Facilitaire medewerkers,Horeca/facilitair,59000,3,28000,48,1,46,-10,1115,cbs,2,-2,-10,5,yes,-18,,cbs,no,Conciërges en teamleiders schoonmaak,whole CBS group
+Beleidsambtenaren,Overheid/publiek,123000,7,62000,112,3,38,6,0414,cbs,5,-2,-10,5,yes,,,cbs,no,Beleidsadviseurs,whole CBS group
+Gemeenteambtenaren,Overheid/publiek,56000,6,46000,59,2,45,-1,0612,aandeel,4,-1,-10,5,yes,,,share,yes,Overheidsambtenaren,whole CBS group
+Belastingambtenaren,Overheid/publiek,18000,7,52000,59,3,45,-1,0612,aandeel,5,-2,-10,5,yes,,,share,yes,Overheidsambtenaren,whole CBS group
+UWV-medewerkers,Overheid/publiek,19900,7,46000,59,2,45,-1,0612,register,5,-2,-10,5,yes,,"UWV jaarverslag 2025: gemiddeld 19.894 fte. Voltijdbanen, geen personen",register,no,Overheidsambtenaren,whole CBS group
+Rechters/officieren,Beveiliging/juridisch,3500,4,115000,61,4,31,9,0621,register,2,6,0,10,yes,,Rechtspraak jaarverslag 2025 (2.715 rechters en raadsheren) + OM (ruim 800 officieren van justitie),register,no,Juristen,whole CBS group
+Cybersecurityspecialisten,ICT,18000,6,88000,62,3,25,2,0812,aandeel,5,0,-10,5,yes,28,,share,yes,Systeembeheerders en netwerkspecialisten,whole CBS group
+Systeemanalisten en ICT-adviseurs,ICT,176000,7,82000,89,3,19,5,0813,cbs,5,-2,-10,5,yes,25,,cbs,no,Systeemanalisten en ICT-adviseurs,whole CBS group
+IT-beheerders/helpdesk,ICT,50000,6,50000,39,2,32,-5,0821,cbs,5,-1,-10,5,yes,,,cbs,no,Gebruikersondersteuning ICT,whole CBS group
+Data-engineers,ICT,21000,7,72000,62,3,25,2,0812,aandeel,6,-1,-10,5,yes,28,,share,yes,Systeembeheerders en netwerkspecialisten,whole CBS group
+UX-designers,Creatief en media,36000,6,62000,66,3,41,1,0221,aandeel,5,-1,-10,5,yes,21,,share,yes,Grafisch vormgevers en productontwerpers,whole CBS group
+Corporate recruiters,Recruitment,25000,7,56000,93,3,50,-7,0415,aandeel,6,0,-10,5,yes,,,share,yes,Specialisten personeels- en loopbaanontwikkeling,whole CBS group
+Intercedenten uitzendbureau,Recruitment,19000,7,40000,-13,2,37,6,0422,aandeel,6,-2,-10,5,yes,-31,,share,yes,Zakelijke dienstverleners,whole CBS group
+L&D specialisten,Recruitment,14000,7,60000,93,3,50,-7,0415,aandeel,6,0,-10,5,yes,,,share,yes,Specialisten personeels- en loopbaanontwikkeling,whole CBS group
+HR-business partners,Recruitment,17000,5,68000,93,3,50,-7,0415,aandeel,4,2,-5,10,yes,,,share,yes,Specialisten personeels- en loopbaanontwikkeling,whole CBS group
+Bedrijfskundigen en organisatieadviseurs,Administratie en financiën,204000,7,70000,70,3,28,8,0413,cbs,5,1,-10,10,yes,29,,cbs,no,Bedrijfskundigen en organisatieadviseurs,whole CBS group
+Boekhouders en administrateurs,Administratie en financiën,157000,8,50000,73,3,41,-7,0421,cbs,7,-3,-15,5,yes,20,,cbs,no,Boekhouders,whole CBS group
+Financieel administratief medewerkers,Administratie en financiën,133000,8,39000,6,2,66,0,0434,cbs,8,-2,-15,5,yes,,,cbs,no,Financieel administratief medewerkers,whole CBS group
+Office managers en managementassistenten,Administratie en financiën,146000,7,41000,26,2,61,-2,0423,cbs,6,-2,-10,5,yes,22,,cbs,no,Office managers en managementassistenten,whole CBS group
+Zakelijke dienstverleners,Administratie en financiën,71000,6,51000,-13,3,37,6,0422,aandeel,5,-1,-10,5,yes,-31,,share,yes,Zakelijke dienstverleners,whole CBS group
+Onderwijsbegeleiders en overige docenten,Onderwijs,111000,5,51000,82,3,59,-2,0115,cbs,4,-3,-10,5,yes,18,,cbs,no,"Onderwijsbegeleiders, onderwijskundigen en overige docenten",whole CBS group
+Winkeliers en teamleiders detailhandel,Commercieel,106000,5,34000,-14,2,46,14,0331,cbs,4,-4,-10,0,yes,,,cbs,no,Winkeliers en teamleiders detailhandel,whole CBS group
+Productieleiders industrie en bouw,Productie/industrie,92000,5,59000,61,2,15,-8,0722,cbs,4,-1,-10,5,yes,,,cbs,no,Productieleiders industrie en bouw,whole CBS group
+Overige verkopers,Commercieel,117000,4,27000,-6,2,64,-7,0334,cbs,4,-3,-10,5,yes,,,cbs,no,Callcentermedewerkers outbound en overige verkopers,whole CBS group
+Kassamedewerkers,Commercieel,88000,4,17000,-9,1,95,6,0333,cbs,4,-5,-15,5,yes,,,cbs,no,Kassamedewerkers,whole CBS group
+Dokters- en tandartsassistenten,Zorg en welzijn,88000,4,32000,19,2,81,-4,1034,cbs,3,4,0,10,yes,,,cbs,no,Dokters- en tandartsassistenten,whole CBS group
+Pedagogisch medewerkers kinderopvang,Onderwijs,129000,2,30000,19,2,82,-3,0132,cbs,1,5,0,10,yes,,,cbs,no,(Pedagogisch) medewerkers kinderopvang,whole CBS group

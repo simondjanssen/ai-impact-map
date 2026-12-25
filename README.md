@@ -62,8 +62,12 @@ for r in sorted(uk, key=lambda r: float(r["ai_score"]), reverse=True)[:5]:
 | `ai_score` | JPE score, 0 to 10 |
 | `jobs` | People working in the occupation |
 | `jobs_estimated` | `true` when it is not a direct official figure |
+| `jobs_basis` | How the count was made: `official`, `cbs`, `cbs_sum` (two groups added), `cbs_minus` (group minus occupations shown separately), `register`, `share` (part of a wider group) or `own_estimate` |
+| `in_totals` | `false` when the occupation shares a code with another one. Leave it out when adding up jobs |
 | `salary` | Pay per year in `salary_currency`. Empty means no figure |
 | `salary_basis` | `gross` or `net`. France is net |
+| `salary_estimated` | `true` for the Netherlands: the author's own estimate, without a fixed formula |
+| `salary_medians_averaged` | More than 1 means the figure is an average of that many group medians, not the median of the occupation |
 | `salary_lower_bound` | `true` when the real figure is at least this amount |
 | `forecast_2030_pct` | Middle of the outlook: expected change in jobs to 2030, in percent |
 | `range_low`, `range_high` | Range of the outlook. Always quote this range |
@@ -94,6 +98,7 @@ An AI layer and a robotics layer come on top of the national projection, unless 
 - The JPE scores are estimates made with language models. The 115 Dutch occupations were compared with the academic Felten AIOE index (r = 0.86).
 - The outlook is a model with a range, not a promise.
 - A score covers a whole occupation. One person's job can differ.
+- The scores were set per country. Compare occupations within a country first.
 - Do not compare salaries across countries directly. Currency and net or gross differ.
 - Do not use this as the only reason for a decision about someone's job.
 
@@ -123,7 +128,7 @@ This rebuilds the `data` folder from the public API. It needs only Python 3.
 
 The scores, outlooks and compilation are licensed under [CC BY 4.0](LICENSE). The official statistics remain subject to the terms of their publishers.
 
-> Janssen, S.D. (2026). *AI Impact Map: Janssen Practical Exposure.* https://simondjanssen.nl/en/ai-map
+> Janssen, S. (2026). *AI Impact Map: AI exposure scores and jobs outlook to 2030 for 548 occupations in five countries* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25626409
 
 ## Author
 

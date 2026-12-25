@@ -1,17 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
-title: "AI Impact Map: Janssen Practical Exposure"
+title: "AI Impact Map: AI exposure scores and jobs outlook to 2030 for 548 occupations in five countries"
 abstract: "AI exposure scores (JPE, 0 to 10) and a jobs outlook to 2030 for 548 occupations in the Netherlands, United States, United Kingdom, Germany and France."
 authors:
   - family-names: Janssen
     given-names: Simon
+    orcid: "https://orcid.org/0009-0009-0727-9298"
     website: "https://simondjanssen.nl/en"
 url: "https://simondjanssen.nl/en/ai-map"
 repository-code: "https://github.com/simondjanssen/ai-impact-map"
 license: CC-BY-4.0
-version: 1.0.0
-date-released: "2026-12-24"
+version: 1.1.0
+doi: 10.5281/zenodo.25626409
+date-released: "2026-12-25"
 keywords:
   - artificial intelligence
   - labour market

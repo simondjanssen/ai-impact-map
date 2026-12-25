@@ -22,8 +22,8 @@ COUNTRY_FILES = {
     "fr": "/data/fr-ai-exposure-map.csv",
 }
 COLUMNS = [
-    "country", "name", "name_en", "sector", "ai_score", "jobs", "jobs_estimated",
-    "salary", "salary_currency", "salary_basis", "salary_lower_bound",
+    "country", "name", "name_en", "sector", "ai_score", "jobs", "jobs_estimated", "jobs_basis",
+    "salary", "salary_currency", "salary_basis", "salary_estimated", "salary_medians_averaged", "salary_lower_bound", "in_totals",
     "forecast_2030_pct", "range_low", "range_high", "trend", "notes", "url",
 ]
 
@@ -38,7 +38,7 @@ def api(**params):
     return json.loads(get(f"{SITE}/api/occupation?{urllib.parse.urlencode(params)}"))
 
 
-def row(country, name):
+def row(country, name, in_totals):
     d = api(country=country, name=name)
     if d["name"] != name:
         raise SystemExit(f"{country}: asked for {name}, got {d['name']}")
@@ -46,8 +46,12 @@ def row(country, name):
     return {
         "country": country, "name": name, "name_en": d["name_en"], "sector": d["sector"],
         "ai_score": d["ai_score"], "jobs": d["jobs"], "jobs_estimated": str(d["jobs_estimated"]).lower(),
+        "jobs_basis": d["jobs_basis"],
         "salary": salary.get("amount", ""), "salary_currency": salary.get("currency", ""),
         "salary_basis": salary.get("basis", ""),
+        "salary_estimated": str(bool(salary.get("estimated"))).lower() if salary else "",
+        "salary_medians_averaged": salary.get("averaged_medians", ""),
+        "in_totals": str(in_totals).lower(),
         "salary_lower_bound": str(salary["lower_bound"]).lower() if salary else "",
         "forecast_2030_pct": forecast["change_pct"], "range_low": forecast["range_low"],
         "range_high": forecast["range_high"], "trend": forecast["trend"],
@@ -57,7 +61,7 @@ def row(country, name):
 
 def main():
     index = api()
-    jobs = [(c, o["name"]) for c in COUNTRY_FILES for o in api(country=c)["occupations"]]
+    jobs = [(c, o["name"], o["in_totals"]) for c in COUNTRY_FILES for o in api(country=c)["occupations"]]
     if len(jobs) != index["total"]:
         raise SystemExit(f"Expected {index['total']} occupations, found {len(jobs)}")
     with ThreadPoolExecutor(8) as pool:
@@ -68,7 +72,7 @@ def main():
         if not (0 <= r["ai_score"] <= 10 and r["jobs"] > 0 and r["range_low"] <= r["forecast_2030_pct"] <= r["range_high"]):
             raise SystemExit(f"Implausible values: {r}")
     for country, text in files.items():
-        expected = sum(1 for c, _ in jobs if c == country)
+        expected = sum(1 for c, *_ in jobs if c == country)
         found = len(list(csv.DictReader(io.StringIO(text))))
         if found != expected:
             raise SystemExit(f"{country}: CSV has {found} rows, API has {expected}")

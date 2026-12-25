@@ -55,7 +55,7 @@ Send only a country and a job title. Never send names, resumes or other personal
 | `name`, `name_en` | The occupation that was found. Check that it fits the question. |
 | `other_matches` | Other occupations that fit the search. Use one of these if the first is wrong. |
 | `ai_score` | JPE score. The higher, the more tasks AI can support or take over. |
-| `jobs` | Number of people working in this occupation. `jobs_estimated` is true when it is not a direct official figure. |
+| `jobs` | Number of people working in this occupation. `jobs_estimated` is true when it is not a direct official figure; `jobs_basis` says how it was made (for example `share` of a wider group). |
 | `salary` | Yearly pay in local currency. Check `basis`: France is net, the others are gross. `lower_bound` means at least this amount. `null` means no figure. |
 | `forecast_2030.range_low`, `range_high` | Expected change in jobs up to 2030, in percent. Always give this range. |
 | `forecast_2030.change_pct` | The middle of the outlook. |
